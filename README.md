@@ -1,4 +1,4 @@
-# Hi, I'm Madiha Asghar 👋
+# Hi, I'm Madiha Asghar 
 
 🎓 Computer Science Bronze Medalist
 
